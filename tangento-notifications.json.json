@@ -1,0 +1,41 @@
+{
+	"version": 1,
+	"enabled": true,
+	"morning_hour": 9,
+	"evening_hour": 18,
+	"return_days": [2, 4],
+	"missions_max_absence_days": 3,
+	"min_games": 3,
+	"texts": {
+		"missions": {
+			"fr": { "title": "Tes missions du jour t'attendent", "body": "De nouvelles missions et de l'XP à gagner. Prêt pour un tour d'orbite ?" },
+			"en": { "title": "Your daily missions are ready", "body": "New missions and XP are waiting. Ready for an orbit?" }
+		},
+		"return": {
+			"fr": { "title": "Ton vaisseau t'attend", "body": "Reviens battre ton record et récupérer tes missions." },
+			"en": { "title": "Your ship is waiting", "body": "Come back to beat your record and grab your missions." }
+		},
+		"event_xmas": {
+			"fr": { "title": "Le mode Noël est là !", "body": "Traîneau, cadeaux et classement de Noël : viens jouer !" },
+			"en": { "title": "Christmas mode is here!", "body": "Sled, gifts and a Christmas leaderboard: come play!" }
+		},
+		"event_halloween": {
+			"fr": { "title": "Halloween est arrivé !", "body": "Un vaisseau exclusif t'attend dans Tangento." },
+			"en": { "title": "Halloween is here!", "body": "An exclusive ship is waiting in Tangento." }
+		}
+	},
+	"events": [
+		{
+			"date": "2026-12-24",
+			"slot": 18,
+			"fr": { "title": "Joyeux réveillon !", "body": "Un petit tour d'orbite avant le repas ? Les cadeaux t'attendent en mode Noël." },
+			"en": { "title": "Merry Christmas Eve!", "body": "A quick orbit before dinner? Gifts are waiting in Christmas mode." }
+		},
+		{
+			"date": "2027-01-01",
+			"slot": 10,
+			"fr": { "title": "Bonne année !", "body": "Nouvelle année, nouveau record ? Ton vaisseau est prêt." },
+			"en": { "title": "Happy New Year!", "body": "New year, new record? Your ship is ready." }
+		}
+	]
+}
