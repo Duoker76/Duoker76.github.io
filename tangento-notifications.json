@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"enabled": false,
+	"enabled": true,
 	"morning_hour": 9,
 	"evening_hour": 18,
 	"return_days": [2, 4],
